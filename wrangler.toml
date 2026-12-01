@@ -6,4 +6,4 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "smatpren-skus"
-database_id = "c34ed77e-8960-42d0-9222-fce41e0311a0"
+database_id = "d9bfbecb-60fd-4403-a920-f4a17b770907"
